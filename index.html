@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Echo Vision</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="./img/icone.jpg">
+</head>
+
+<body>
+  <style>
+    * {
+      scroll-behavior: smooth;
+      scroll-padding-top: 30rem;
+    }
+
+    .caixa {
+      justify-content: center;
+      justify-items: center;
+      height: auto;
+      color: white;
+    }
+
+    .caixa p {
+      font-size: 1rem;
+    }
+
+    @media (max-width: 990px) {
+      .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #333;
+        position: absolute;
+        top: 60px;
+        left: 0;
+      }
+
+      .menu a {
+        padding: 10px;
+        border-top: 1px solid #444;
+      }
+
+      .hamburguer {
+        display: block;
+      }
+
+      .menu.ativo {
+        display: flex;
+      }
+
+      #menu-toggle :checked~.menu {
+        display: flex;
+      }
+
+      .menu-toggle:checked~.menu {
+        display: flex;
+      }
+
+      .barras {
+        width: 25px;
+        height: 3px;
+        background-color: white;
+        margin: 4px 0;
+        transition: 0.4s;
+      }
+    }
+    .logo a {
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+    }
+    .teste{
+      display: none;
+    }
+    #fechar{
+      display: none;
+    }
+  </style>
+  <header class="cabecalho">
+    <div class="logo"><a href="#">ECHO <span>VISION</span></a></div>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" style="display: none;">
+    <label for="menu-toggle" class="menu-btn">
+      <div class="barras"></div>
+      <div class="barras"></div>
+      <div class="barras"></div>
+    </label>
+    <nav class="menu">
+      <a href="#">Início</a>
+      <a href="#ComoSurgiu">Como Surgiu</a>
+      <a href="#ComoFoiFeito">Como foi Feito</a>
+      <a href="#QuemVaiSerAjudado">Quem vai  ser ajudado</a>
+      <a href="#TiposDeficienciaVisual">Tipos de Deficiência Visual</a>      
+      <a href="#Curiosidades">Curiosidades</a>
+
+    </nav>
+  </header>
+  <section class="principal">
+    <div class="fundo">
+      <div class="texto-principal">
+        <h1>Entenda sobre a <span>ECHO VISION</span></h1>
+        <p>Esse é um site que explica um pouco sobre o nosso Projeto de Ano Letivo </p>
+        <a href="./arquivos.html/criadores.html"><button class="botao">Criadores</button></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="comum" id="ComoSurgiu">
+    <h3>Como Surgiu</h3>
+    <p>Esta seção descreve a origem do projeto, incluindo a inspiração e as ideias iniciais.</p>
+    <br><br>
+    <h4>Inspiração para o Projeto:</h4>
+    <br>
+    <p>A ideia do nosso projeto surgiu a partir da observação de um problema real: muitas pessoas com deficiência visual não têm acesso a tecnologias assistivas por causa do alto custo. Sabemos que já existem óculos inteligentes que ajudam na locomoção e na identificação de obstáculos, mas percebemos que o preço elevado torna esse recurso inacessível para grande parte da população.Foi pensando nisso que surgiu a inspiração para criar um óculos assistivo de baixo custo, que pudesse ser utilizado por qualquer pessoa que necessitasse, sem depender de um investimento alto. </p>
+    <br><br>
+    <p>Nossa principal motivação foi unir tecnologia e empatia, buscando desenvolver uma solução prática, acessível e que realmente fizesse diferença na vida das pessoas. No início, nossas ideias se basearam em pesquisas sobre modelos já existentes e nas dificuldades enfrentadas por quem tem deficiência visual no dia a dia. A partir disso, pensamos em formas de simplificar o funcionamento do óculos, reduzindo custos, mas mantendo eficiência e segurança. Assim, nosso projeto nasceu do desejo de tornar a inclusão uma realidade acessível a todos, mostrando que a tecnologia pode, e deve estar, ao alcance de quem mais precisa dela.</p>
+    <br><br><br>
+  </section>
+  <section class="comum" id="ComoFoiFeito">
+    <h3>Como Foi Feito</h3>
+    <h5>Nós seguimos alguns passos para o desenvolvimento do projeto, sendo os principais:</h5>
+    <br><br>
+    <ol>
+      <li>Pesquisa sobre tecnologias assistivas existentes.</li> <br>
+      <li>Identificação das necessidades específicas de pessoas com deficiência visual.</li><br>
+      <li>Desenvolvimento de protótipos utilizando Arduino e sensores.</li><br>
+    </ol>
+  </section>
+
+  <section class="comum" id="QuemVaiSerAjudado">
+    <h3>Quem Vai Ser Ajudado</h3>
+    <p>Esta seção descreve os grupos de pessoas que serão beneficiados pelo projeto.</p>
+<p>Nosso projeto é voltado para pessoas com deficiência visual, que enfrentam diariamente grandes desafios para se locomover com segurança e independência. Muitas delas não têm acesso a tecnologias assistivas por conta do alto custo, o que limita sua autonomia e as expõe a riscos ao andar sozinhas em diferentes ambientes. Pensando nisso, desenvolvemos um óculos acessível, capaz de detectar obstáculos próximos e emitir um alerta sonoro, ajudando o usuário a se orientar melhor e evitar acidentes. Queremos ajudar principalmente quem depende de recursos simples, mas eficientes, para viver com mais liberdade e confiança. Nosso foco está em proporcionar uma ferramenta que realmente faça diferença na vida dessas pessoas, promovendo inclusão, segurança e igualdade de oportunidades. O projeto nasce da vontade de unir empatia e tecnologia para transformar a mobilidade e o dia a dia de quem mais precisa.</p>
+  </section>
+    </section>
+  <section class="itens" id="TiposDeficienciaVisual">
+    <h2>Tipos de Deficiência Visual</h2>
+    <div class="caixas-itens">
+      <a href="#teste"><button onclick="baixaVisao()">
+          <div class="caixa">Baixa Visão</div>
+        </button></a>
+      <a href="#teste"><button onclick="Cegueira()">
+          <div class="caixa">Cegueira</div>
+        </button></a>
+      <a href="#teste"><button onclick="CegueiraCongenita()">
+          <div class="caixa">Cegueira Congênita</div>
+        </button></a>
+      <a href="#teste"><button onclick="CegueiraAdquirida()">
+          <div class="caixa">Cegueira Adquirida</div>
+        </button></a>
+      <a href="#teste" id="fechar"><button onclick="Fechar()">
+          <div class="caixa">"FECHAR"</div>
+        </button></a>
+    </div>
+  </section>
+  <section class="teste" id="teste">
+    <div class="caixa" id="ok" >
+      <h3 class="titulo"></h3>
+      <p class="descricao"></p>
+    </div>
+  </section>
+  <section class="comum" id="Curiosidades">
+    <h3>Curiosidades</h3>
+    <ul>
+      <li>O Arduino é uma plataforma de prototipagem eletrônica criada para facilitar a programação e a criação de projetos tecnológicos. Ele usa uma placa controladora que pode ser conectada a sensores, motores e outros dispositivos. Uma das aplicações mais importantes do Arduino é no desenvolvimento de tecnologias assistivas, principalmente para pessoas com deficiência visual.</li>
+      <br><br>
+      <li>Pessoas com deficiência visual enfrentam grandes desafios na locomoção, leitura e percepção do ambiente ao redor. Pensando nisso, sensores podem ser utilizados para “traduzir” o ambiente físico em estímulos que a pessoa possa entender. Com o Arduino, é possível programar sensores de distância, sensores ultrassônicos e sensores infravermelhos para detectar obstáculos e emitir avisos sonoros ou vibrações. Assim, o Arduino se torna uma ferramenta que transforma informação visual em informação tátil ou auditiva. <br>Por exemplo, existe a ideia de criar óculos com sensor para deficientes visuais : pequenos sensores integrados na armação identificam objetos próximos e fazem o Arduino emitir sons ou vibrações conforme a distância dos obstáculos. Desse jeito, a pessoa pode “perceber” o ambiente à sua volta sem enxergar, aumentando a segurança ao caminhar. Isso mostra como a tecnologia não é apenas inovação: ela pode trazer autonomia, acessibilidade e inclusão para quem mais precisa.</li>
+    </ul>
+  </section>
+  <footer class="rodape">
+    <p>© 2025 Echo Vision. Todos os direitos reservados.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criadores - ECHO VISION</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../img/icone.jpg">
+
+</head>
+
+<body>
+    <style>
+
+        .isso{
+            text-decoration: none;
+        }
+        .criadores {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5rem;
+            padding: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .geral {
+            width: 50%;
+            background-color: #fff;
+            border-radius: 24px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .imagemperfil {
+            border: 2px solid #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            gap: 1rem;
+        }
+        .imagemperfil img{
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .descrição h4 {
+            margin-top: 15px;
+            font-size: 2rem;
+            text-align: justify;
+            color: #333;
+        }
+
+            .imagemperfil  p {
+                margin-top: 15px;
+                font-size: 1.6rem;
+                text-align: justify;
+                color: #333;
+            }
+
+        .geral .descrição {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 998px) {
+            .criadores {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .imagemperfil {
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+            }
+            .imagemperfil li ul{
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 500px) {
+            img {
+                width: 100%;
+                height: auto;
+            }
+            .geral{
+                width: 100%;
+            }
+             .imagemperfil  ul li {
+            margin-top: 15px;
+            font-size: 1rem ;
+            text-align: justify;
+        }
+        }
+
+        @media (max-width: 990px) {
+            .menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background-color: #333;
+                position: absolute;
+                top: 60px;
+                left: 0;
+            }
+
+            .menu a {
+                padding: 10px;
+                border-top: 1px solid #444;
+            }
+
+            .hamburguer {
+                display: block;
+            }
+
+            .menu.ativo {
+                display: flex;
+            }
+
+            #menu-toggle :checked~.menu {
+                display: flex;
+            }
+
+            .menu-toggle:checked~.menu {
+                display: flex;
+            }
+
+            .barras {
+                width: 25px;
+                height: 3px;
+                background-color: white;
+                margin: 4px 0;
+                transition: 0.4s;
+            }
+        }
+    .logo a {
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+    }
+    </style>
+    <header class="cabecalho">
+    <div class="logo"><a class="isso" href="../index.html">ECHO <span>VISION</span></a></div>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" style="display: none;">
+        <label for="menu-toggle" class="menu-btn">
+            <div class="barras"></div>
+            <div class="barras"></div>
+            <div class="barras"></div>
+        </label>
+        <nav class="menu">
+            <a href="../index.html">Início</a>
+
+        </nav>
+    </header>
+    <section class="principal">
+        <div class="fundo">
+            <div class="texto-principal">
+                <h1>Conheça os criadores da <span>ECHO VISION</span></h1>
+                <p>Essa parte do site é dedicada a apresentar os criadores do projeto ECHO VISION.</p>
+                <a href="#"><button class="botao">Criadores</button></a>
+            </div>
+        </div>
+    </section>
+    <section class="criadores">
+        <div class="geral">
+            <div class="descrição">
+                <h4>Miguel M.</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/MIGUEL.png" alt="" width="180rem">
+                    <ul>
+                        <br><br><br><br>
+                        <p>Programador</p>
+                        <p>Idealista</p>
+                    </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Fernando</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/FERNANDO.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Programador</p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Renato</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/RENATO.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Criador de ideias </p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Enzo</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/ENZO.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Programador</p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Mateus Munoz</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/MATEUS M.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Criador de ideias </p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Leonardo</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/LEONARNDO.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Criador de ideias</p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <br><br>
+        <div class="geral">
+            <div class="descrição">
+                <h4>Matheus S</h4>
+            </div>
+            <div class="imagemperfil">
+                <img src="../img/MATHEUS S.jpg" alt="" width="180rem">
+                <ul>
+                    <br><br><br><br>
+                    <p>Programador</p>
+                    <p>Pesquisador</p>
+                </ul>
+            </div>
+        </div>
+        <BR></BR><BR></BR>
+    </section>
+    <footer class="rodape">
+        <p>© 2025 Futuro da IA. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
